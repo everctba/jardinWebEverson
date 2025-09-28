@@ -1,0 +1,238 @@
+/* 
+Fontes  */
+@import url('https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap');
+
+
+
+
+
+
+
+
+
+
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+    /* font-family: "Zalando Sans Expanded", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal; */
+    /* line-height: 1.6; */
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+.container{
+
+}
+
+.page-wrapper{
+/* background-color: aquamarine; */
+
+    width: 100%;
+        height: 100vh;
+    margin: auto;
+    
+    background-color: rgb(0, 128, 128);
+    background-image: url(https://wallpapers.com/images/high/windows-98-1920-x-1080-b0z5bbsyor15fd3u.webp);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: right;
+}
+
+
+#jar-header{
+    /* font-family: "Zalando Sans Expanded", sans-serif; */
+        font-family: Arial, sans-serif;
+        /* font-family: Trebuchet MS; */
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1.1;
+    font-size: 24px;
+    width: 100%;
+    display: flex;
+        justify-content: space-between;
+    flex-direction: row;
+    align-items: stretch;
+    background-color: rgb(128, 128, 128);
+    padding: 6px 20px;
+        box-sizing: border-box;
+    border-style: outset;
+    border-width: 2px;
+    border-color: #b7b7b7;
+
+
+}
+
+#jar-header  h2{
+    
+    font-optical-sizing: auto;
+    font-weight: 600!important;
+    font-style: normal;
+    line-height: 1.2;
+    font-size: 18px;
+
+}
+#jar-footer{
+
+  width: 54px;
+    background-color: #537777c7;
+    position: absolute;
+    margin-bottom: 32px;
+    top: -140px;
+    aspect-ratio: 1 / 1;
+    left: -121px;
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+    align-content: center;
+    align-items: center;
+}
+
+#jar-summary{
+    
+    border-style: groove;
+    border-width: 4px;
+    width: 871px;
+    position: absolute;
+    top: 80px;
+    left: 120px;
+    background-color: rgb(0 0 128);
+    padding: 4px;
+    overflow-x: clip;
+    height: 31px;
+        box-sizing: border-box;
+}
+
+#jar-summary .p1{
+
+    width: 772px;
+
+    background-color: rgb(0 0 128);
+    color: white;
+    font-size: large;
+    font-family: "Arial";
+    overflow-x: clip;
+    white-space: nowrap;
+        position: absolute;
+    animation:animaScrollX  7s linear  infinite ;
+    /* top: 80px;
+    left: 120px; */
+}
+@keyframes animaScrollX {
+  0% {
+    transform: translateX(0); /* Start position */
+    left: 0px;
+   
+  }
+ 100% {
+    transform: translateX(-700px); /* Mid-point position */
+   
+  }
+    
+  }
+
+  #jar-summary .p2{
+
+    width: 871px;
+
+    background-color: rgb(192, 192, 192);
+    color: black;
+    font-size: 16px;
+        height: 20px;
+    padding-top: 2px;
+    font-family: "Arial";
+    overflow-x: clip;
+    white-space: nowrap;
+    position: absolute;
+    top: 27px;
+      box-sizing: border-box;
+    padding-left: 8px;
+    left: -1px;
+    /* top: 80px;
+    left: 120px; */
+    border-style: groove;
+    border-top: 0;
+    border-bottom: 0px;
+    border-width: 6px;
+}
+
+.preamble{
+    padding-left: 6px;
+    position: absolute;
+    background-color: white;
+    top: 130px;
+    width: 871px;
+    left: 123px;
+    box-sizing: border-box;
+    line-height: 1.2;
+}
+#jar-preamble{
+
+ 
+    border-style: groove;
+    border-top: 0;
+    border-bottom: 0px;
+   
+    border-width: 6px;
+ 
+}
+
+.supporting{
+     padding-left: 6px;
+    position: absolute;
+    background-color: #ffffff9c;
+    top: 264px;
+    width: 871px;
+    left: 123px;
+    box-sizing: border-box;
+    line-height: 1.2;
+    border-style: groove;
+    border-top: 0;
+    border-bottom: 0px;
+    border-width: 6px;
+}
